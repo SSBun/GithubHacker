@@ -1,0 +1,20 @@
+Local account management · sample data
+Real CLI output. Isolated HOME. No GitHub API calls.
+
+$ ghacker config list
+     Saved GitHub Accounts
+┏━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━┓
+┃ Alias    ┃ Username         ┃
+┡━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━┩
+│ personal │ example-personal │
+│ work     │ example-work     │
+└──────────┴──────────────────┘
+$ ghacker logout work
+✓ Removed account: work
+$ ghacker config list
+     Saved GitHub Accounts
+┏━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━┓
+┃ Alias    ┃ Username         ┃
+┡━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━┩
+│ personal │ example-personal │
+└──────────┴──────────────────┘

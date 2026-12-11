@@ -1,5 +1,7 @@
 # 任务索引
 
+- [修复 README SOP 合规缺项并推送](tasks/readme-sop-compliance.md) — In Progress (2026-12-11 15:52)
+
 - [创建 SSBun Mail 邮箱操作全局 SOP](tasks/ssbun-mail-create-sop.md) — Completed (2026-12-10 16:23)
 
 - [创建跨网站虚构用户资料全局 SOP](tasks/mock-account-profile-sop.md) — Blocked (2026-12-10 14:52)

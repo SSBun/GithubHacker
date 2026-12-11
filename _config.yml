@@ -1,5 +1,5 @@
-title: GitHub Hacker
-description: CLI tool to manage multiple GitHub accounts for batch operations like starring, watching, and forking repositories.
+title: ghacker
+description: One terminal for your GitHub accounts. Save aliases, inspect repository status, and choose accounts for operations.
 baseurl: "/GithubHacker"
 url: "https://ssbun.github.io"
 

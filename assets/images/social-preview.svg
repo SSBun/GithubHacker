@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
-  <title id="title">ghacker：多个 GitHub 账号，一个终端入口</title>
-  <desc id="desc">深蓝背景上的紫青色 ASCII 章鱼，配有 ghacker 项目名、定位和仓库地址。</desc>
+  <title id="title">ghacker: one terminal for your GitHub accounts</title>
+  <desc id="desc">A purple and cyan ASCII octopus, the ghacker name, tagline and repository address on a dark blue background.</desc>
   <style>text { white-space: pre; }</style>
   <defs>
     <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101724"/><stop offset="1" stop-color="#16132b"/></linearGradient>
@@ -26,8 +26,8 @@
   <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif">
     <text x="552" y="182" font-family="monospace" font-size="18" letter-spacing="3" fill="#67e8f9">GITHUB ACCOUNT CLI</text>
     <text x="546" y="288" font-size="104" font-weight="750" letter-spacing="-4" fill="#f1f5f9">ghacker</text>
-    <text x="552" y="351" font-size="30" fill="#dce5f4">多个 GitHub 账号，一个终端入口</text>
-    <text x="552" y="404" font-size="20" fill="#a7b6ce">账号管理 · 仓库操作 · 本地配置</text>
+    <text x="552" y="351" font-size="27" fill="#dce5f4">One terminal. Your GitHub accounts.</text>
+    <text x="552" y="404" font-size="20" fill="#a7b6ce">Account aliases · Repo actions · Local config</text>
     <rect x="552" y="446" width="272" height="48" rx="12" fill="#172a37" stroke="#285367"/>
     <text x="574" y="477" font-family="monospace" font-size="22" fill="#67e8f9">$ ghacker --help</text>
     <text x="552" y="553" font-family="monospace" font-size="18" fill="#a7b6ce">github.com/SSBun/GithubHacker</text>

@@ -1,0 +1,126 @@
+<svg class="rich-terminal" width="1068" height="538" viewBox="0 0 1068 538.0" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Real ghacker output with isolated sample account data">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+    text { white-space: pre; }
+
+    .terminal-4012027212-matrix {
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .terminal-4012027212-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .terminal-4012027212-r1 { fill: #68a0b3;font-weight: bold }
+.terminal-4012027212-r2 { fill: #c5c8c6 }
+.terminal-4012027212-r3 { fill: #868887 }
+.terminal-4012027212-r4 { fill: #98a84b;font-weight: bold }
+.terminal-4012027212-r5 { fill: #c5c8c6;font-style: italic; }
+.terminal-4012027212-r6 { fill: #c5c8c6;font-weight: bold }
+.terminal-4012027212-r7 { fill: #68a0b3 }
+.terminal-4012027212-r8 { fill: #98a84b }
+    </style>
+
+    <defs>
+    <clipPath id="terminal-4012027212-clip-terminal">
+      <rect x="0" y="0" width="1048.2" height="487.0" />
+    </clipPath>
+    <clipPath id="terminal-4012027212-line-0">
+    <rect x="0" y="1.5" width="1049.2" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4012027212-line-1">
+    <rect x="0" y="25.9" width="1049.2" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4012027212-line-2">
+    <rect x="0" y="50.3" width="1049.2" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4012027212-line-3">
+    <rect x="0" y="74.7" width="1049.2" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4012027212-line-4">
+    <rect x="0" y="99.1" width="1049.2" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4012027212-line-5">
+    <rect x="0" y="123.5" width="1049.2" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4012027212-line-6">
+    <rect x="0" y="147.9" width="1049.2" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4012027212-line-7">
+    <rect x="0" y="172.3" width="1049.2" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4012027212-line-8">
+    <rect x="0" y="196.7" width="1049.2" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4012027212-line-9">
+    <rect x="0" y="221.1" width="1049.2" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4012027212-line-10">
+    <rect x="0" y="245.5" width="1049.2" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4012027212-line-11">
+    <rect x="0" y="269.9" width="1049.2" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4012027212-line-12">
+    <rect x="0" y="294.3" width="1049.2" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4012027212-line-13">
+    <rect x="0" y="318.7" width="1049.2" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4012027212-line-14">
+    <rect x="0" y="343.1" width="1049.2" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4012027212-line-15">
+    <rect x="0" y="367.5" width="1049.2" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4012027212-line-16">
+    <rect x="0" y="391.9" width="1049.2" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4012027212-line-17">
+    <rect x="0" y="416.3" width="1049.2" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-4012027212-line-18">
+    <rect x="0" y="440.7" width="1049.2" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#292929" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1066" height="536" rx="8"/><text class="terminal-4012027212-title" fill="#c5c8c6" text-anchor="middle" x="533" y="27">ghacker&#160;·&#160;local&#160;account&#160;management</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+
+    <g transform="translate(9, 41)" clip-path="url(#terminal-4012027212-clip-terminal)">
+
+    <g class="terminal-4012027212-matrix">
+    <text class="terminal-4012027212-r1" x="0" y="20" textLength="463.6" clip-path="url(#terminal-4012027212-line-0)">Local&#160;account&#160;management&#160;·&#160;sample&#160;data</text><text class="terminal-4012027212-r2" x="1049.2" y="20" textLength="12.2" clip-path="url(#terminal-4012027212-line-0)">
+</text><text class="terminal-4012027212-r3" x="0" y="44.4" textLength="634.4" clip-path="url(#terminal-4012027212-line-1)">Real&#160;CLI&#160;output.&#160;Isolated&#160;HOME.&#160;No&#160;GitHub&#160;API&#160;calls.</text><text class="terminal-4012027212-r2" x="1049.2" y="44.4" textLength="12.2" clip-path="url(#terminal-4012027212-line-1)">
+</text><text class="terminal-4012027212-r2" x="1049.2" y="68.8" textLength="12.2" clip-path="url(#terminal-4012027212-line-2)">
+</text><text class="terminal-4012027212-r4" x="0" y="93.2" textLength="256.2" clip-path="url(#terminal-4012027212-line-3)">$&#160;ghacker&#160;config&#160;list</text><text class="terminal-4012027212-r2" x="1049.2" y="93.2" textLength="12.2" clip-path="url(#terminal-4012027212-line-3)">
+</text><text class="terminal-4012027212-r5" x="0" y="117.6" textLength="378.2" clip-path="url(#terminal-4012027212-line-4)">&#160;&#160;&#160;&#160;&#160;Saved&#160;GitHub&#160;Accounts&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-4012027212-r2" x="1049.2" y="117.6" textLength="12.2" clip-path="url(#terminal-4012027212-line-4)">
+</text><text class="terminal-4012027212-r2" x="0" y="142" textLength="378.2" clip-path="url(#terminal-4012027212-line-5)">┏━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━┓</text><text class="terminal-4012027212-r2" x="1049.2" y="142" textLength="12.2" clip-path="url(#terminal-4012027212-line-5)">
+</text><text class="terminal-4012027212-r2" x="0" y="166.4" textLength="12.2" clip-path="url(#terminal-4012027212-line-6)">┃</text><text class="terminal-4012027212-r6" x="24.4" y="166.4" textLength="97.6" clip-path="url(#terminal-4012027212-line-6)">Alias&#160;&#160;&#160;</text><text class="terminal-4012027212-r2" x="134.2" y="166.4" textLength="12.2" clip-path="url(#terminal-4012027212-line-6)">┃</text><text class="terminal-4012027212-r6" x="158.6" y="166.4" textLength="195.2" clip-path="url(#terminal-4012027212-line-6)">Username&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-4012027212-r2" x="366" y="166.4" textLength="12.2" clip-path="url(#terminal-4012027212-line-6)">┃</text><text class="terminal-4012027212-r2" x="1049.2" y="166.4" textLength="12.2" clip-path="url(#terminal-4012027212-line-6)">
+</text><text class="terminal-4012027212-r2" x="0" y="190.8" textLength="378.2" clip-path="url(#terminal-4012027212-line-7)">┡━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━┩</text><text class="terminal-4012027212-r2" x="1049.2" y="190.8" textLength="12.2" clip-path="url(#terminal-4012027212-line-7)">
+</text><text class="terminal-4012027212-r2" x="0" y="215.2" textLength="12.2" clip-path="url(#terminal-4012027212-line-8)">│</text><text class="terminal-4012027212-r7" x="24.4" y="215.2" textLength="97.6" clip-path="url(#terminal-4012027212-line-8)">personal</text><text class="terminal-4012027212-r2" x="134.2" y="215.2" textLength="12.2" clip-path="url(#terminal-4012027212-line-8)">│</text><text class="terminal-4012027212-r8" x="158.6" y="215.2" textLength="195.2" clip-path="url(#terminal-4012027212-line-8)">example-personal</text><text class="terminal-4012027212-r2" x="366" y="215.2" textLength="12.2" clip-path="url(#terminal-4012027212-line-8)">│</text><text class="terminal-4012027212-r2" x="1049.2" y="215.2" textLength="12.2" clip-path="url(#terminal-4012027212-line-8)">
+</text><text class="terminal-4012027212-r2" x="0" y="239.6" textLength="12.2" clip-path="url(#terminal-4012027212-line-9)">│</text><text class="terminal-4012027212-r7" x="24.4" y="239.6" textLength="97.6" clip-path="url(#terminal-4012027212-line-9)">work&#160;&#160;&#160;&#160;</text><text class="terminal-4012027212-r2" x="134.2" y="239.6" textLength="12.2" clip-path="url(#terminal-4012027212-line-9)">│</text><text class="terminal-4012027212-r8" x="158.6" y="239.6" textLength="195.2" clip-path="url(#terminal-4012027212-line-9)">example-work&#160;&#160;&#160;&#160;</text><text class="terminal-4012027212-r2" x="366" y="239.6" textLength="12.2" clip-path="url(#terminal-4012027212-line-9)">│</text><text class="terminal-4012027212-r2" x="1049.2" y="239.6" textLength="12.2" clip-path="url(#terminal-4012027212-line-9)">
+</text><text class="terminal-4012027212-r2" x="0" y="264" textLength="378.2" clip-path="url(#terminal-4012027212-line-10)">└──────────┴──────────────────┘</text><text class="terminal-4012027212-r2" x="1049.2" y="264" textLength="12.2" clip-path="url(#terminal-4012027212-line-10)">
+</text><text class="terminal-4012027212-r4" x="0" y="288.4" textLength="256.2" clip-path="url(#terminal-4012027212-line-11)">$&#160;ghacker&#160;logout&#160;work</text><text class="terminal-4012027212-r2" x="1049.2" y="288.4" textLength="12.2" clip-path="url(#terminal-4012027212-line-11)">
+</text><text class="terminal-4012027212-r8" x="0" y="312.8" textLength="12.2" clip-path="url(#terminal-4012027212-line-12)">✓</text><text class="terminal-4012027212-r2" x="12.2" y="312.8" textLength="268.4" clip-path="url(#terminal-4012027212-line-12)">&#160;Removed&#160;account:&#160;work</text><text class="terminal-4012027212-r2" x="1049.2" y="312.8" textLength="12.2" clip-path="url(#terminal-4012027212-line-12)">
+</text><text class="terminal-4012027212-r4" x="0" y="337.2" textLength="256.2" clip-path="url(#terminal-4012027212-line-13)">$&#160;ghacker&#160;config&#160;list</text><text class="terminal-4012027212-r2" x="1049.2" y="337.2" textLength="12.2" clip-path="url(#terminal-4012027212-line-13)">
+</text><text class="terminal-4012027212-r5" x="0" y="361.6" textLength="378.2" clip-path="url(#terminal-4012027212-line-14)">&#160;&#160;&#160;&#160;&#160;Saved&#160;GitHub&#160;Accounts&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-4012027212-r2" x="1049.2" y="361.6" textLength="12.2" clip-path="url(#terminal-4012027212-line-14)">
+</text><text class="terminal-4012027212-r2" x="0" y="386" textLength="378.2" clip-path="url(#terminal-4012027212-line-15)">┏━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━┓</text><text class="terminal-4012027212-r2" x="1049.2" y="386" textLength="12.2" clip-path="url(#terminal-4012027212-line-15)">
+</text><text class="terminal-4012027212-r2" x="0" y="410.4" textLength="12.2" clip-path="url(#terminal-4012027212-line-16)">┃</text><text class="terminal-4012027212-r6" x="24.4" y="410.4" textLength="97.6" clip-path="url(#terminal-4012027212-line-16)">Alias&#160;&#160;&#160;</text><text class="terminal-4012027212-r2" x="134.2" y="410.4" textLength="12.2" clip-path="url(#terminal-4012027212-line-16)">┃</text><text class="terminal-4012027212-r6" x="158.6" y="410.4" textLength="195.2" clip-path="url(#terminal-4012027212-line-16)">Username&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-4012027212-r2" x="366" y="410.4" textLength="12.2" clip-path="url(#terminal-4012027212-line-16)">┃</text><text class="terminal-4012027212-r2" x="1049.2" y="410.4" textLength="12.2" clip-path="url(#terminal-4012027212-line-16)">
+</text><text class="terminal-4012027212-r2" x="0" y="434.8" textLength="378.2" clip-path="url(#terminal-4012027212-line-17)">┡━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━┩</text><text class="terminal-4012027212-r2" x="1049.2" y="434.8" textLength="12.2" clip-path="url(#terminal-4012027212-line-17)">
+</text><text class="terminal-4012027212-r2" x="0" y="459.2" textLength="12.2" clip-path="url(#terminal-4012027212-line-18)">│</text><text class="terminal-4012027212-r7" x="24.4" y="459.2" textLength="97.6" clip-path="url(#terminal-4012027212-line-18)">personal</text><text class="terminal-4012027212-r2" x="134.2" y="459.2" textLength="12.2" clip-path="url(#terminal-4012027212-line-18)">│</text><text class="terminal-4012027212-r8" x="158.6" y="459.2" textLength="195.2" clip-path="url(#terminal-4012027212-line-18)">example-personal</text><text class="terminal-4012027212-r2" x="366" y="459.2" textLength="12.2" clip-path="url(#terminal-4012027212-line-18)">│</text><text class="terminal-4012027212-r2" x="1049.2" y="459.2" textLength="12.2" clip-path="url(#terminal-4012027212-line-18)">
+</text><text class="terminal-4012027212-r2" x="0" y="483.6" textLength="378.2" clip-path="url(#terminal-4012027212-line-19)">└──────────┴──────────────────┘</text><text class="terminal-4012027212-r2" x="1049.2" y="483.6" textLength="12.2" clip-path="url(#terminal-4012027212-line-19)">
+</text>
+    </g>
+    </g>
+</svg>
