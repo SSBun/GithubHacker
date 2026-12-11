@@ -32,7 +32,7 @@ dependencies = [
 ]
 
 [project.scripts]
-github-hacker = "githubhacker.cli:app"
+ghacker = "githubhacker.cli:app"
 
 [project.urls]
 Homepage = "https://github.com/SSBun/GithubHacker"

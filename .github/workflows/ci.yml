@@ -23,4 +23,4 @@ jobs:
           pip install -e .
 
       - name: Run help command
-        run: github-hacker --help
+        run: ghacker --help

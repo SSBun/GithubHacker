@@ -6,6 +6,8 @@ import typer
 import click
 from rich.console import Console
 from rich.table import Table
+from rich.text import Text
+from typer.core import TyperGroup
 from rich.progress import Progress, SpinnerColumn, TextColumn, BarColumn, TaskProgressColumn
 
 from . import account_manager, storage
@@ -14,17 +16,38 @@ from . import __version__
 
 console = Console()
 
+
+class GhackerGroup(TyperGroup):
+    def parse_args(self, ctx, args):
+        if not args and not ctx.resilient_parsing:
+            args = ["--help"]
+        return super().parse_args(ctx, args)
+
+    def format_help(self, ctx, formatter):
+        logo = Text()
+        logo.append("           .------.\n          /        \\\n         | ", style="bright_magenta")
+        logo.append("[>_][__]", style="bright_cyan")
+        logo.append(" |\n         |    __    |\n          \\        /\n", style="bright_magenta")
+        logo.append("       ___/        \\___\n      / __  /|  |\\  __ \\\n", style="bright_blue")
+        logo.append("     / / / / |  | \\ \\ \\ \\\n     \\_) \\_) (__) (_/ (_/\n", style="bright_cyan")
+        logo.append("             ghacker\n", style="bold bright_cyan")
+        console.print(logo, highlight=False)
+        super().format_help(ctx, formatter)
+
+
 # Create config subcommand group
 config_app = typer.Typer(help="Manage account configuration")
 app = typer.Typer(
-    help="GitHub Hacker - Manage multiple GitHub accounts",
+    name="ghacker",
+    cls=GhackerGroup,
+    help="ghacker - Manage multiple GitHub accounts",
 )
 app.add_typer(config_app, name="config")
 
 
 def version_callback(value: bool):
     if value:
-        console.print(f"github-hacker version [bold]{__version__}[/bold]")
+        console.print(f"ghacker version [bold]{__version__}[/bold]")
         raise typer.Exit()
 
 
@@ -658,21 +681,21 @@ def main():
     except click.exceptions.ClickException as e:
         console.print(f"[red]Error:[/red] {e.format_message()}")
         console.print("\n[bold cyan]Examples:[/bold cyan]")
-        console.print("  github-hacker login <name> <token>")
-        console.print("  github-hacker logout <name>")
-        console.print("  github-hacker config list")
-        console.print("  github-hacker config import <file>")
-        console.print("  github-hacker config export <file>")
-        console.print("  github-hacker config whoami")
-        console.print("  github-hacker config validate")
-        console.print("  github-hacker star <repo>")
-        console.print("  github-hacker star <repo> -a <account>")
-        console.print("  github-hacker unstar <repo>")
-        console.print("  github-hacker watch <repo>")
-        console.print("  github-hacker unwatch <repo>")
-        console.print("  github-hacker status <repo>")
-        console.print("  github-hacker fork <repo>")
-        console.print("  github-hacker info <repo>")
+        console.print("  ghacker login <name> <token>")
+        console.print("  ghacker logout <name>")
+        console.print("  ghacker config list")
+        console.print("  ghacker config import <file>")
+        console.print("  ghacker config export <file>")
+        console.print("  ghacker config whoami")
+        console.print("  ghacker config validate")
+        console.print("  ghacker star <repo>")
+        console.print("  ghacker star <repo> -a <account>")
+        console.print("  ghacker unstar <repo>")
+        console.print("  ghacker watch <repo>")
+        console.print("  ghacker unwatch <repo>")
+        console.print("  ghacker status <repo>")
+        console.print("  ghacker fork <repo>")
+        console.print("  ghacker info <repo>")
         console.print("\n[dim]Run with --help for more information.[/dim]")
     except Exception as e:
         console.print(f"[red]Error:[/red] {e}")

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">ghacker 彩色 ASCII 章鱼</title>
+  <desc id="desc">戴青色终端眼镜的紫色章鱼，蓝色与青色腕足；沿用命令行中的 ASCII 造型。</desc>
+  <style>text { white-space: pre; }</style>
+  <rect x="8" y="8" width="496" height="496" rx="104" fill="#101724" stroke="#34435e" stroke-width="3"/>
+  <path d="M80 88h52M80 88v36M432 388v36h-52" fill="none" stroke="#22d3ee" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="24" style="white-space:pre" xml:space="preserve">
+    <text x="56" y="153" fill="#c084fc">           .------.</text>
+    <text x="56" y="185" fill="#c084fc">          /        \</text>
+    <text x="56" y="217" fill="#c084fc">         | <tspan fill="#67e8f9">[&gt;_][__]</tspan> |</text>
+    <text x="56" y="249" fill="#c084fc">         |    __    |</text>
+    <text x="56" y="281" fill="#c084fc">          \        /</text>
+    <text x="56" y="313" fill="#93c5fd">       ___/        \___</text>
+    <text x="56" y="345" fill="#93c5fd">      / __  /|  |\  __ \</text>
+    <text x="56" y="377" fill="#67e8f9">     / / / / |  | \ \ \ \</text>
+    <text x="56" y="409" fill="#67e8f9">     \_) \_) (__) (_/ (_/</text>
+  </g>
+</svg>
